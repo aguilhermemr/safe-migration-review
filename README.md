@@ -7,7 +7,7 @@ El skill combina dos piezas:
 1. **Un pre-filtro estático en Python** (`check_migrations.py`) que revisa cada línea de las migraciones con expresiones regulares y marca operaciones peligrosas. Es rápido, determinista y no necesita conexión a la base de datos.
 2. **Instrucciones para Claude** (`SKILL.md` y `risk-checklist.md`) que le dicen cómo contrastar esos hallazgos con el contexto del proyecto (motor, ORM, historial de git) y cómo redactar el informe.
 
-Hay un documento explicativo en portugués, con un diagrama del flujo, en [docs/explicacao-pt.md](docs/explicacao-pt.md) (también en [PDF](docs/explicacao-pt.pdf)).
+La documentación técnica en formato IEEE está en [docs/documentacion-tecnica-ieee.pdf](docs/documentacion-tecnica-ieee.pdf).
 
 ## Estructura del repositorio
 
@@ -15,8 +15,7 @@ Hay un documento explicativo en portugués, con un diagrama del flujo, en [docs/
 safe-migration-review/
 ├── README.md                           # Este documento
 ├── docs/
-│   ├── explicacao-pt.md                # Documento explicativo en portugués
-│   └── explicacao-pt.pdf               # El mismo documento en PDF
+│   └── documentacion-tecnica-ieee.pdf  # Documentación técnica (formato IEEE)
 ├── install.sh                          # Enlaza los skills en ~/.claude/skills (idempotente)
 ├── examples/
 │   └── demo.sh                         # Prueba de punta a punta con una migración riesgosa
